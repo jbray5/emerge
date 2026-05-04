@@ -17,8 +17,7 @@ that would have required a major lab a few years ago. The bottleneck is no
 longer the models. It's the orchestration, the user experience, and the
 ability to communicate results visually.
 
-Emerge is the platform I wish existed when I started exploring this space:
-opinionated, beautiful, hybrid local/cloud, and built for sharing results.
+Emerge is the platform I wish existed when I started exploring this space: beautiful, hybrid local/cloud, and built for sharing results.
 
 ## Goals
 
